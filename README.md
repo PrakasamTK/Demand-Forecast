@@ -54,7 +54,7 @@ A comprehensive machine learning-powered web application for retail demand forec
 1. **Clone the repository**
    ```bash
    git clone <repository-url>
-   cd AI-Powered-Retail-Demand-Forecasting
+   cd Demand-Forecast
    ```
 
 2. **Install dependencies**
